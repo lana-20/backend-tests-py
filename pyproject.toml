@@ -5,7 +5,7 @@ description = "Backend and data-store tests in Python: GraphQL, SQL on four engi
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "alembic==1.20.1",
-    "boto3==1.44.12",
+    "boto3==1.44.15",
     "cryptography==50.0.2",
     "fastapi==0.165.0",
     "google-cloud-firestore==2.34.1",
