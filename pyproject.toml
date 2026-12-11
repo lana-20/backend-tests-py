@@ -6,7 +6,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "alembic==1.20.1",
     "boto3==1.44.12",
-    "cryptography==50.0.2",
+    "cryptography==51.0.1",
     "fastapi==0.165.0",
     "google-cloud-firestore==2.34.1",
     "paramiko==5.1.0",
