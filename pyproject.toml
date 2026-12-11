@@ -18,7 +18,7 @@ dependencies = [
     "requests==2.34.2",
     "sqlalchemy==2.1.9",
     "strawberry-graphql==0.341.3",
-    "uvicorn==0.54.0",
+    "uvicorn==0.56.0",
 ]
 
 [dependency-groups]
